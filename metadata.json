@@ -1,0 +1,6 @@
+{
+  "name": "Accountability QLD",
+  "description": "Advocacy and petition for child protection system reform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

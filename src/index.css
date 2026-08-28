@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ochre-light: #F2C68F;
+  --color-ochre: #C47227;
+  --color-ochre-dark: #7A4214;
+  --color-earth-light: #9A8F7F;
+  --color-earth: #5C5243;
+  --color-earth-dark: #25211A;
+  --color-rust: #964B2C;
+  --color-desert: #F8F2E8;
+  --color-water: #1E6B7C;
+  --color-leaf: #3D661F;
+  --color-alert: #A82F28;
+  --color-safe: #2E7D4C;
+  --color-ink: #1A1712;
+
+  --font-display: "DM Serif Display", serif;
+  --font-sans: "Raleway", sans-serif;
+
+  --animate-float-slow: float 6s ease-in-out infinite;
+  --animate-pulse-soft: pulse-soft 4s ease-in-out infinite;
+  --animate-fade-in: fadeIn 1s ease-out forwards;
+  --animate-slide-up: slideUp 0.8s ease-out forwards;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+@keyframes pulse-soft {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 0.6; }
+}
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes slideUp {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@utility dot-pattern {
+  background-image: radial-gradient(currentColor 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+@utility dot-pattern-dense {
+  background-image: radial-gradient(currentColor 1.5px, transparent 1.5px);
+  background-size: 12px 12px;
+}
+@utility sacred-border {
+  border-image: linear-gradient(135deg, var(--color-ochre), var(--color-earth-dark), var(--color-ochre)) 1;
+  border-width: 4px;
+  border-style: solid;
+}
+@utility card-lift {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  &:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 24px 48px rgba(0,0,0,0.2);
+  }
+}
+@utility text-glow {
+  text-shadow: 0 0 30px rgba(196, 114, 39, 0.4);
+}
+@utility page-section {
+  scroll-margin-top: 100px;
+}
+@utility bg-bush-gradient {
+  background: linear-gradient(180deg, #F8E4C8 0%, #F8F2E8 40%, #E8D4B8 100%);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background-color: var(--color-desert);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
